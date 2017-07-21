@@ -1,1 +1,1 @@
-* Sample
+* [keychord BUG: Double free or freeing an invalid pointer](https://groups.google.com/forum/#!topic/syzandroid/V_CT4wsf8Wo)
